@@ -1,0 +1,26 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #ffe8b5;
+    margin-top: 50px;
+}
+
+h1 {
+    color: brown;
+}
+
+.pizza-area {
+    margin-top: 30px;
+}
+
+#volume {
+    width: 350px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#pizza {
+    font-size: 100px;
+    margin-top: 20px;
+    transition: transform 0.3s;
+}
